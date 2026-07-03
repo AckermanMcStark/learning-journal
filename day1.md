@@ -12,10 +12,6 @@ Les dictionnaires permettent de représenter facilement des données sous forme 
 ## Difficultés
 Je n'ai pas encore travaillé les structures conditionnelles (if/elif/else) sur HackerRank. C'est un point à renforcer.
 
-## Lecture
-- Investopedia : *Understanding Series EE Savings Bonds*.
-- Towards Data Science : *I Spent an Hour on a Data Preprocessing Task Before Asking Gemini*.
-
 ## Projet
 Réflexion sur le projet **Finance Tracker** et préparation de l'environnement de travail.
 
